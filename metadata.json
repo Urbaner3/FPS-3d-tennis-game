@@ -1,0 +1,6 @@
+{
+  "name": "草地網球對決",
+  "description": "使用左右方向鍵與空白鍵操控球拍的極簡草地網球遊戲，具備完整網球計分系統。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
